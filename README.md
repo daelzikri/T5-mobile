@@ -2,19 +2,18 @@
 - **NIM:** F1D02310088
 
 ## Screenshot Aplikasi
-*Pastikan Anda telah mengambil screenshot dan menyimpannya di folder `screenshots/` agar gambar di bawah muncul.*
 
-| Login Page | Student List (Main) |
+| Login Page | Login Gagal |
 |:---:|:---:|
-| ![Login](screenshots/login.jpg) | ![List](screenshots/list.jpg) |
+| ![Login](screenshots/login.jpg) | ![List](screenshots/logingagal.jpg) |
 
-| Detail & Notes | Add/Edit Form |
+| Request Gagal | Tampilan Loading |
 |:---:|:---:|
-| ![Detail](screenshots/detail.jpg) | ![Form](screenshots/form.jpg) |
+| ![Detail](screenshots/request.jpg) | ![Form](screenshots/loading.jpg) |
 
-| Searching | Swipe to Delete |
+| RecyclerView data pasien |  RecyclerView data pasien |
 |:---:|:---:|
-| ![Detail](screenshots/search.jpg) | ![Form](screenshots/swipe.jpg) |
+| ![Detail](screenshots/data1.jpg) | ![Form](screenshots/data2.jpg) |
 
 ## Cara Menjalankan Project
 1. Clone repository ini.
